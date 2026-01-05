@@ -1,0 +1,13 @@
+environment: production
+servers:
+  - name: web-1
+    cpu: 4
+    memory_gb: 8
+    ports: [80, 443]
+    role: web
+
+  - name: db-1
+    cpu: 8
+    memory_gb: 16
+    ports: [5432]
+    role: database
