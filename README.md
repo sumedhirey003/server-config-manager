@@ -31,3 +31,12 @@ pip install -r requirements.txt
 python src/main.py --config configs/prod.yaml --dry-run
 python src/main.py --config configs/prod.yaml
 ```
+## Output
+
+After successful validation, the tool generates a final configuration file:
+output/final_config.json
+
+This file contains the validated and structured server configuration
+ready for deployment or further automation.
+
+Note: The `output/` directory is excluded from version control as it contains generated artifacts.
